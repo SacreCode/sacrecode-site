@@ -221,7 +221,7 @@ const TAB = {
     <div class="form">Δsim(W) = 1 − max<sub>k</sub> cos(E(W), E(P<sub>k</sub>))</div>
     <p>W is the work, P are its nearest machine-made neighbours, E turns both into points in meaning space. Near 0, anyone could make it. Near 1, only you.</p>
     <p>The engine runs on Python and FastAPI, with Claude for descriptors, MiniLM and Voyage for embeddings, 26-field provenance logging in Supabase, and repeat-run stability checks.</p>
-    <div class="acts" style="margin-top:26px"><a class="btn hot" href="../index.html#navigator">Open the Navigator</a><button type="button" class="btn" data-open="record">See the dated record</button></div>`,
+    <div class="acts" style="margin-top:26px"><a class="btn hot" href="index.html#navigator">Open the Navigator</a><button type="button" class="btn" data-open="record">See the dated record</button></div>`,
   enterprise: () => `<h2>Enterprise Architecture across the <strong>Globe</strong>.</h2>
     ${row('Jun 2023 – Dec 2026', 'Zimmer Biomet EMEA', 'Senior Business Analyst, Digital Transformation. IT lead for Central Europe and Emerging Markets, and member of the AI Tiger Team. Guided Salesforce Sales and Service rollouts across markets with different law and regulation, and researched AI adoption in operations.')}
     ${row('Jun 2021 – Jun 2023', 'Independent consulting, EMEA', 'Salesforce marketing automation and functional architect for makepositive, flair.hr, Capgemini and Anglo-American University. Built and managed a team of admins and developers across five Salesforce clouds, with ERP integrations.')}
